@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- AI extraction runs server-side in src/lib/analyze.server.ts via @lovable.dev/ai-gateway (openai/gpt-6-astra, Responses, strict json_schema); why: keeps the key on the server and output typed.
+- Saved plans live in browser localStorage (key `onetap.plan.v1`); why: the app has no accounts or database by design.
